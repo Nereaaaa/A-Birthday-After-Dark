@@ -1,0 +1,65 @@
+<div class="world" [class.scene-title]="scene === 'title'">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="moon" aria-hidden="true"></div>
+  <div class="distant-pines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span class="sigil">✦ &nbsp; 30 DE DICIEMBRE</span>
+  </header>
+  <div class="winter-garland" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <main class="stage">
+    <section class="screen title-screen" [hidden]="scene !== 'title'">
+      <div class="eyebrow">Una tarde de invierno · Un encuentro fuera de lo común</div>
+      <img class="pixel-wreath-image" src="/assets/Corona%20navide%C3%B1a%20pixel%20art%20con%20lazo%20rojo.png" alt="" aria-hidden="true">
+      <div class="pixel-tree" aria-hidden="true"><i></i><i></i><i></i><b></b><span>✦</span></div>
+      <div class="title-lockup">
+        <p class="pretitle">TIENES UNA INVITACIÓN MUY ESPECIAL A</p>
+        <h1>UN CUMPLEAÑOS<br><em>ENTRE SOMBRAS</em></h1>
+        <button class="pixel-button primary" type="button" (click)="next('letter')"><span>✦</span> ABRIR LA INVITACIÓN <span>✦</span></button>
+      </div>
+      <p class="bottom-note">LAS PUERTAS SE ABREN A LAS SEIS DE LA TARDE</p>
+    </section>
+
+    <section class="screen content-screen" [hidden]="scene !== 'letter'">
+      <div class="chapter">CAPÍTULO I <span>—</span> LA INVITACIÓN</div>
+      <div class="letter-frame">
+        <div class="letter-corner top-left">✧</div><div class="letter-corner top-right">✧</div>
+        <div class="wax-seal">A</div>
+        <p class="letter-kicker">UNA CARTA PARA TI</p>
+        <h2>Querido invitado:</h2>
+        <p>Cuando el año llega a su fin, se acerca una tarde muy especial.</p>
+        <p>        Las copas están listas, la música empieza a sonar y la taberna aguarda bajo la luz de la luna.</p>
+        <p>Te invito a celebrar un año más de vida, risas y un poquito de travesura.</p>
+        <p class="letter-signoff">Tu presencia es esperada.</p>
+        <div class="letter-corner bottom-left">✧</div><div class="letter-corner bottom-right">✧</div>
+      </div>
+      <div class="nav-row"><button class="text-button" (click)="next('title')">← VOLVER</button><button class="pixel-button" (click)="next('details')">DESCUBRIR LOS DETALLES →</button></div>
+    </section>
+
+    <section class="screen content-screen" [hidden]="scene !== 'details'">
+      <div class="chapter">CAPÍTULO II <span>—</span> LA CELEBRACIÓN</div>
+      <h2 class="section-title">La tarde te <em>llama.</em></h2>
+      <p class="section-intro">Unos detalles antes de cruzar el umbral.</p>
+      <div class="details-grid">
+        <article class="detail-card"><span class="detail-icon">✧</span><small>LA FECHA</small><strong>30 DE DICIEMBRE</strong><p>El último capítulo del año.</p></article>
+        <article class="detail-card"><span class="detail-icon">☾</span><small>LA HORA</small><strong>18:00</strong><p>Al caer la tarde.</p></article>
+        <a class="detail-card location-card" href="https://maps.app.goo.gl/ekFPTqr3mA8M8bDU6" target="_blank" rel="noopener noreferrer"><span class="detail-icon">⌂</span><small>EL LUGAR</small><strong>LA RAMONA</strong><p>Abre la ubicación.</p></a>
+        <article class="detail-card"><span class="detail-icon">♜</span><small>LA INDUMENTARIA</small><strong>ALGO NAVIDEÑO</strong><p>Si es ridículo mejor.</p></article>
+      </div>
+      <div class="nav-row"><button class="text-button" (click)="next('letter')">← VOLVER</button><button class="pixel-button" (click)="next('rsvp')">RESPONDER A LA LLAMADA →</button></div>
+    </section>
+
+    <section class="screen content-screen rsvp-screen" [hidden]="scene !== 'rsvp'">
+      <div class="chapter">CAPÍTULO III <span>—</span> TU DECISIÓN</div>
+      <div class="rsvp-ornament">☾ &nbsp; ✦ &nbsp; ☽</div>
+      <h2 class="section-title">¿Te unes a<br>la <em>celebración?</em></h2>
+      <p class="section-intro">La celebración no sería lo mismo sin ti.</p>
+      <a class="pixel-button primary forms-link" href="https://docs.google.com/forms/d/e/1FAIpQLScOJZ60mx6BotnhK7s-7tsId5p5shrfM6fJzXTzjDQvipc01g/viewform" target="_blank" rel="noopener noreferrer">✦ CONFIRMAR ASISTENCIA ✦</a>
+      <p class="forms-note">Se abrirá el formulario para indicar tu nombre y si podrás venir.</p>
+      <div class="nav-row"><button class="text-button" (click)="next('details')">← VOLVER</button><span class="end-mark">UN CUMPLEAÑOS ENTRE SOMBRAS · 2026</span></div>
+    </section>
+  </main>
+  <footer class="footer"><span>✦</span> UN CUMPLEAÑOS ENTRE SOMBRAS <span>✦</span></footer>
+</div>

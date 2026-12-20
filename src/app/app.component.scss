@@ -58,7 +58,7 @@ h1{font-family:'Courier New',monospace;letter-spacing:-2px;text-shadow:4px 4px 0
 @media(max-width:600px){.winter-garland{top:57px;width:58vw}.pixel-tree{left:1%;bottom:10%;transform:scale(.75);transform-origin:bottom left}}
 
 /* Generated village illustration as the page-wide background. */
-.world{background-color:#0b0a11;background-image:linear-gradient(180deg,rgba(8,7,13,.48),rgba(8,7,13,.57) 58%,rgba(8,7,13,.72)),url('/assets/pixel-christmas-village.png');background-size:cover;background-position:center;background-attachment:fixed}
+.world{background-color:#0b0a11;background-image:linear-gradient(180deg,rgba(8,7,13,.48),rgba(8,7,13,.57) 58%,rgba(8,7,13,.72)),url('/A-Birthday-After-Dark/assets/pixel-christmas-village.png');background-size:cover;background-position:center;background-attachment:fixed}
 .moon,.distant-pines,.pixel-tree,.winter-garland{display:none}
 .castle{filter:drop-shadow(5px 5px 0 #070609);}
 @media(max-width:600px){.world{background-attachment:scroll;background-position:center center}}
@@ -211,3 +211,4 @@ h1{font-family:'Courier New',monospace;letter-spacing:-2px;text-shadow:4px 4px 0
 .detail-card p{font-size:14px}
 @media(max-width:600px){.detail-card small{font-size:11px}.detail-card strong{font-size:13px}.detail-card p{font-size:12px}}
 @media(max-width:370px){.detail-card small{font-size:10px}.detail-card strong{font-size:12px}.detail-card p{font-size:11px}}
+
